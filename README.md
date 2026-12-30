@@ -10,4 +10,4 @@ I build developer tools, maintain the [Monad docs](https://docs.monad.xyz/), org
 - **[mipland.com](https://mipland.com/)** — interactive visual explainers for Monad Improvement Proposals
 - **[clear-signing-helper](https://portdeveloper.github.io/clear-signing-helper/)** — agent skill for ERC-7730 clear-signing registry submissions
 - **[llms-txt-check](https://github.com/portdeveloper/llms-txt-check)** & **[scoreboard](https://portdeveloper.github.io/llms-txt-scoreboard/)** — live `llms.txt` validation and weekly docs health scans
-- **[blitz.devnads.com](https://blitz.devnads.com/)** & **[MOST](https://most.devnads.com/)** — Monad hackathon platform & open-source contributor track
+- **[blitz.devnads.com](https://blitz.devnads.com/)** — Monad hackathon platform
