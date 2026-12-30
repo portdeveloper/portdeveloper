@@ -6,6 +6,7 @@ I build developer tools, maintain the [Monad docs](https://docs.monad.xyz/), org
 
 ### Things I'm building & maintaining
 
+- **[agent-ablate](https://github.com/portdeveloper/agent-ablate)** — deterministic A/B and Leave-One-Out ablation eval CLI for `AGENTS.md` and `SKILL.md` across Claude Code and Codex ([write-up](https://portdeveloper.github.io/articles/most-of-your-agents-md-is-dead-weight.html))
 - **[docusaurus-plugin-copy-page-button](https://github.com/portdeveloper/docusaurus-plugin-copy-page-button)** — copy-page-as-markdown & open-in-AI button on 28+ docs sites
 - **[mipland.com](https://mipland.com/)** — interactive visual explainers for Monad Improvement Proposals
 - **[clear-signing-helper](https://portdeveloper.github.io/clear-signing-helper/)** — agent skill for ERC-7730 clear-signing registry submissions
